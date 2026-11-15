@@ -1,7 +1,7 @@
 # AgriMarket · Maquetación inicial del MVP (Actividad 2)
 
 Maquetación en HTML5, CSS y JavaScript mínimo, coherente con el diseño de Figma:
-https://www.figma.com/design/0PQp1BITRVnzf8BpYNQNzr](https://www.figma.com/design/0PQp1BITRVnzf8BpYNQNzr/AgriMarket-%E2%80%94-Actividad-2--UI-Kit--wireframes-y-prototipo
+https://www.figma.com/design/0PQp1BITRVnzf8BpYNQNzr/AgriMarket-%E2%80%94-Actividad-2--UI-Kit--wireframes-y-prototipo
 
 ## Cómo abrirla
 Abre `index.html` en el navegador. No necesita instalación ni servidor.
