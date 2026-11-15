@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio · AgriMarket</title>
+  <meta name="description" content="AgriMarket conecta a pequeños productores agrícolas con compradores, sin intermediarios.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="navbar">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="brand-mark"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21c0-9 6-15 15-16-1 9-7 15-15 16z"/><path d="M5 21 14 12"/></svg></span>AgriMarket</a>
+      
+      <button class="btn btn-ghost nav-toggle" aria-expanded="false" aria-controls="menu" data-nav-toggle><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menú</button>
+      <ul class="nav-links" id="menu">
+        <li><a href="buscar.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Buscar productos</a></li>
+        <li><a href="login.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Ingresar</a></li>
+        <li><a href="registro.html" class="btn btn-primary">Registrarme</a></li>
+      </ul>
+    </div>
+  </header>
+  <main id="contenido">
+
+    <section class="hero">
+      <div class="container">
+        <h1>Compra directo al campesino, fresco y sin intermediarios</h1>
+        <p class="lead">Encuentra productores de tu región, mira quién cultiva lo que comes y haz tu pedido en pocos pasos.</p>
+        <form class="search-box" action="buscar.html" role="search">
+          <div class="field"><label for="q">¿Qué buscas?</label><input class="input" id="q" name="q" placeholder="Ej.: aguacate, queso, fríjol"></div>
+          <div class="field"><label for="mun">Municipio</label><select class="select" id="mun" name="mun"><option value="">Todos los municipios</option><option>Dosquebradas</option><option>Marsella</option><option>Pereira</option><option>Santa Rosa de Cabal</option></select></div>
+          <button class="btn btn-primary btn-lg" style="align-self:end"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Buscar</button>
+        </form>
+      </div>
+    </section>
+
+    <div class="container">
+      <section class="section" aria-labelledby="cat-title">
+        <div class="section-head"><h2 id="cat-title">Explora por categoría</h2></div>
+        <div class="grid grid-4">
+          <a class="category" href="buscar.html?cat=frutas"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7c-3-2-8-1-8 5 0 5 4 9 8 8 4 1 8-3 8-8 0-6-5-7-8-5z"/><path d="M12 7c0-2 1-4 3-4"/></svg>Frutas</a>
+          <a class="category" href="buscar.html?cat=verduras"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 9 4 20M15 9a3 3 0 0 0-4-1L4 20l12-7a3 3 0 0 0-1-4z"/><path d="M15 9c1-2 3-3 6-3M15 9c1-2 1-4 0-6M15 9l3 2"/></svg>Verduras</a>
+          <a class="category" href="buscar.html?cat=lacteos"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6v3l2 3v12H7V9l2-3z"/><path d="M7 13h10"/></svg>Lácteos</a>
+          <a class="category" href="buscar.html?cat=granos"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V9"/><path d="M12 13c-3 0-4-2-4-4 3 0 4 2 4 4zM12 13c3 0 4-2 4-4-3 0-4 2-4 4zM12 18c-3 0-4-2-4-4 3 0 4 2 4 4zM12 18c3 0 4-2 4-4-3 0-4 2-4 4zM12 9c-1.5-1.5-1.5-4 0-6 1.5 2 1.5 4.5 0 6z"/></svg>Granos</a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="rol-title">
+        <div class="section-head"><h2 id="rol-title">¿Cómo quieres usar AgriMarket?</h2></div>
+        <div class="role-cta">
+          <div class="card">
+            <h3 class="row"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l2-6h14l2 6M4 10v10h16V10M9 20v-6h6v6"/></svg>Soy productor</h3>
+            <p>Publica lo que cosechas con foto y precio, y recibe pedidos directos de compradores de tu región.</p>
+            <a class="btn btn-primary btn-lg" href="registro.html?rol=productor">Quiero vender</a>
+          </div>
+          <div class="card">
+            <h3 class="row"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.5 11h11L21 7H6.5"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg>Soy comprador</h3>
+            <p>Busca productos frescos por categoría o municipio y pide directamente a quien los cultiva.</p>
+            <a class="btn btn-secondary btn-lg" href="buscar.html">Quiero comprar</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="dest-title">
+        <div class="section-head"><h2 id="dest-title">Recién cosechado</h2><a href="buscar.html">Ver todos los productos</a></div>
+        <div class="grid grid-3">
+          <article class="card product-card" data-cat="frutas" data-mun="Santa Rosa de Cabal" data-name="aguacate hass">
+          <div class="media"><img src="img/aguacate.svg" alt="Aguacates Hass enteros y uno partido por la mitad"></div>
+          <div class="body">
+            <span class="muted">Frutas</span>
+            <h3>Aguacate Hass</h3>
+            <div class="price">$5.500 <small>/ kg</small></div>
+            <div class="meta"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Don Hernán · Finca La Esperanza</div>
+            <div class="meta"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Santa Rosa de Cabal</div>
+            <div class="meta"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7M12 11v10"/></svg>Disponible: 40 kg</div>
+            <a class="btn btn-secondary btn-block" href="producto.html">Ver producto</a>
+          </div>
+        </article>
+          <article class="card product-card" data-cat="lacteos" data-mun="Marsella" data-name="queso campesino">
+          <div class="media"><img src="img/queso.svg" alt="Trozo de queso campesino"></div>
+          <div class="body">
+            <span class="muted">Lácteos</span>
+            <h3>Queso campesino</h3>
+            <div class="price">$16.000 <small>/ libra</small></div>
+            <div class="meta"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Doña Marleny · Finca El Roble</div>
+            <div class="meta"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Marsella</div>
+            <div class="meta"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7M12 11v10"/></svg>Disponible: 25 libras</div>
+            <a class="btn btn-secondary btn-block" href="producto.html">Ver producto</a>
+          </div>
+        </article>
+          <article class="card product-card" data-cat="frutas" data-mun="Dosquebradas" data-name="mora de castilla">
+          <div class="media"><img src="img/mora.svg" alt="Moras de Castilla"></div>
+          <div class="body">
+            <span class="muted">Frutas</span>
+            <h3>Mora de Castilla</h3>
+            <div class="price">$4.800 <small>/ libra</small></div>
+            <div class="meta"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Luis Ángel · Finca Los Alpes</div>
+            <div class="meta"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Dosquebradas</div>
+            <div class="meta"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7M12 11v10"/></svg>Disponible: 30 libras</div>
+            <a class="btn btn-secondary btn-block" href="producto.html">Ver producto</a>
+          </div>
+        </article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="how-title">
+        <div class="section-head"><h2 id="how-title">Así funciona</h2></div>
+        <ol class="steps-how grid grid-3">
+          <li><div><h4>Busca</h4><p class="muted">Filtra por categoría y municipio para ver productores cercanos.</p></div></li>
+          <li><div><h4>Pide</h4><p class="muted">Envía una solicitud con la cantidad que necesitas.</p></div></li>
+          <li><div><h4>Acuerda la entrega</h4><p class="muted">Cuando el productor acepta, coordinan por WhatsApp la entrega y el pago.</p></div></li>
+        </ol>
+      </section>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container row between">
+      <span>AgriMarket · Prototipo del MVP · Datos de ejemplo</span>
+      <span>Tus datos se tratan según la Ley 1581 de 2012</span>
+    </div>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

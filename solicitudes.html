@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solicitudes recibidas · AgriMarket</title>
+  <meta name="description" content="AgriMarket conecta a pequeños productores agrícolas con compradores, sin intermediarios.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="navbar">
+    <div class="container">
+      <a class="brand" href="panel.html"><span class="brand-mark"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21c0-9 6-15 15-16-1 9-7 15-15 16z"/><path d="M5 21 14 12"/></svg></span>AgriMarket</a>
+      <span class="muted">Productor</span>
+      <button class="btn btn-ghost nav-toggle" aria-expanded="false" aria-controls="menu" data-nav-toggle><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menú</button>
+      <ul class="nav-links" id="menu">
+        <li><a href="panel.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9h-6v-6H9v6H3z"/></svg>Panel</a></li>
+        <li><a href="mis-productos.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7M12 11v10"/></svg>Mis productos</a></li>
+        <li><a href="publicar.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Publicar</a></li>
+        <li><a href="solicitudes.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13h5l2 3h4l2-3h5"/><path d="M5 5h14l2 8v6H3v-6l2-8z"/></svg>Solicitudes <span class="nav-count" data-pending-count aria-label="3 pendientes">3</span></a></li>
+        <li><a href="perfil.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Mi perfil</a></li>
+        <li><a href="index.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h11"/></svg>Salir</a></li>
+      </ul>
+    </div>
+  </header>
+  <main id="contenido">
+
+    <div class="container page" style="max-width:900px">
+      <div class="page-head"><div><h1>Solicitudes recibidas</h1><p class="muted" style="margin:0">Responde pronto: los compradores confían más cuando reciben respuesta el mismo día.</p></div></div>
+      <div class="tabs" role="tablist" aria-label="Filtrar solicitudes">
+        <button class="tab" role="tab" aria-selected="true" data-tab="pending">Pendientes (<span data-pending-count>3</span>)</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="accepted">Aceptadas</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="rejected">Rechazadas</button>
+      </div>
+      <div class="stack" data-request-list>
+        <article class="card request" data-request="r1" data-state="pending">
+          <div class="thumb"><img src="img/aguacate.svg" alt=""></div>
+          <div>
+            <h3>Laura Martínez pide 5 kg de aguacate hass</h3>
+            <div class="meta"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Hace 2 horas</div>
+            <p class="quote">“¿Me lo puede dejar el sábado en Dosquebradas?”</p>
+          </div>
+          <span class="badge badge-pending" data-badge><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Pendiente</span>
+          <div class="actions" data-actions><button class="btn btn-primary" data-accept="r1"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Aceptar</button><button class="btn btn-danger" data-reject="r1"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Rechazar</button></div>
+        </article>
+        <article class="card request" data-request="r2" data-state="pending">
+          <div class="thumb"><img src="img/tomate.svg" alt=""></div>
+          <div>
+            <h3>Carlos Ruiz pide 10 kg de tomate chonto</h3>
+            <div class="meta"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Hace 5 horas</div>
+            <p class="quote">“Es para un restaurante, puedo recoger en la finca.”</p>
+          </div>
+          <span class="badge badge-pending" data-badge><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Pendiente</span>
+          <div class="actions" data-actions><button class="btn btn-primary" data-accept="r2"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Aceptar</button><button class="btn btn-danger" data-reject="r2"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Rechazar</button></div>
+        </article>
+        <article class="card request" data-request="r3" data-state="pending">
+          <div class="thumb"><img src="img/mazorca.svg" alt=""></div>
+          <div>
+            <h3>Ana Lucía Ospina pide 20 unidades de mazorca tierna</h3>
+            <div class="meta"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Ayer, 6:15 p. m.</div>
+            
+          </div>
+          <span class="badge badge-pending" data-badge><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Pendiente</span>
+          <div class="actions" data-actions><button class="btn btn-primary" data-accept="r3"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Aceptar</button><button class="btn btn-danger" data-reject="r3"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Rechazar</button></div>
+        </article>
+        <article class="card request" data-request="r4" data-state="accepted">
+          <div class="thumb"><img src="img/aguacate.svg" alt=""></div>
+          <div>
+            <h3>Jorge Restrepo pide 3 kg de aguacate hass</h3>
+            <div class="meta"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Aceptada el 5 de noviembre</div>
+            <p class="quote">“Puedo recoger el domingo.”</p>
+          </div>
+          <span class="badge badge-accepted" data-badge><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Aceptada</span>
+          <div class="actions" data-actions><a class="btn btn-whatsapp" href="https://wa.me/573001234567" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.5-4A8 8 0 1 1 8 18.5L4 20z"/><path d="M9 10c0 2.5 2.5 5 5 5l1.2-1.2-1.8-1-1 .8c-.8-.4-1.6-1.2-2-2l.8-1-1-1.8L9 10z"/></svg>Escribir a Jorge</a></div>
+        </article>
+        <article class="card request" data-request="r5" data-state="rejected">
+          <div class="thumb"><img src="img/tomate.svg" alt=""></div>
+          <div>
+            <h3>Paula Gil pide 15 kg de tomate chonto</h3>
+            <div class="meta"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Rechazada el 3 de noviembre</div>
+            <p class="quote">“Entrega en Cartago”</p>
+          </div>
+          <span class="badge badge-rejected" data-badge><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Rechazada</span>
+          <div class="actions" data-actions></div>
+        </article>
+      </div>
+      <div class="card empty hidden" data-request-empty><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13h5l2 3h4l2-3h5"/><path d="M5 5h14l2 8v6H3v-6l2-8z"/></svg><h2 style="font-size:var(--fs-h4)">No tienes solicitudes aquí</h2><p class="muted" style="margin:0">Cuando un comprador te pida algo, aparecerá en esta lista.</p></div>
+    </div>
+    <div class="alert alert-success toast hidden" role="status" data-toast><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><p data-toast-text></p></div>
+  </main>
+  <footer class="footer">
+    <div class="container row between">
+      <span>AgriMarket · Prototipo del MVP · Datos de ejemplo</span>
+      <span>Tus datos se tratan según la Ley 1581 de 2012</span>
+    </div>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

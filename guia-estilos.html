@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guía de estilos (UI Kit) · AgriMarket</title>
+  <meta name="description" content="AgriMarket conecta a pequeños productores agrícolas con compradores, sin intermediarios.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="navbar">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="brand-mark"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21c0-9 6-15 15-16-1 9-7 15-15 16z"/><path d="M5 21 14 12"/></svg></span>AgriMarket</a>
+      
+      <button class="btn btn-ghost nav-toggle" aria-expanded="false" aria-controls="menu" data-nav-toggle><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menú</button>
+      <ul class="nav-links" id="menu">
+        <li><a href="buscar.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Buscar productos</a></li>
+        <li><a href="login.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Ingresar</a></li>
+        <li><a href="registro.html" class="btn btn-primary">Registrarme</a></li>
+      </ul>
+    </div>
+  </header>
+  <main id="contenido">
+
+    <div class="container page">
+      <h1>Guía de estilos · UI Kit de AgriMarket</h1>
+      <p class="lead muted">Colores, tipografía, botones y componentes del MVP. Cada estilo tiene su equivalente en Figma y en <code>css/styles.css</code>.</p>
+
+      <section class="section" style="padding-top:var(--sp-5)"><h2>1. Colores</h2>
+        <h3 style="font-size:var(--fs-h4)">Marca</h3>
+        <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">
+          <div class="card" style="padding:0;overflow:hidden"><div style="height:84px;background:#14532D"></div><div style="padding:var(--sp-3)"><strong>Verde campo 800</strong><br><span class="muted">#14532D</span><br><code>--c-primary-800</code></div></div><div class="card" style="padding:0;overflow:hidden"><div style="height:84px;background:#1B5E20"></div><div style="padding:var(--sp-3)"><strong>Verde campo 700</strong><br><span class="muted">#1B5E20</span><br><code>--c-primary-700</code></div></div><div class="card" style="padding:0;overflow:hidden"><div style="height:84px;background:#2E7D32"></div><div style="padding:var(--sp-3)"><strong>Verde campo 600</strong><br><span class="muted">#2E7D32</span><br><code>--c-primary-600</code></div></div><div class="card" style="padding:0;overflow:hidden"><div style="height:84px;background:#E8F5E9"></div><div style="padding:var(--sp-3)"><strong>Verde campo 100</strong><br><span class="muted">#E8F5E9</span><br><code>--c-primary-100</code></div></div><div class="card" style="padding:0;overflow:hidden"><div style="height:84px;background:#5D4037"></div><div style="padding:var(--sp-3)"><strong>Tierra 700</strong><br><span class="muted">#5D4037</span><br><code>--c-earth-700</code></div></div><div class="card" style="padding:0;overflow:hidden"><div style="height:84px;background:#F3ECE7"></div><div style="padding:var(--sp-3)"><strong>Tierra 100</strong><br><span class="muted">#F3ECE7</span><br><code>--c-earth-100</code></div></div>
+        </div>
+        <h3 style="font-size:var(--fs-h4);margin-top:var(--sp-5)">Neutros y estados</h3>
+        <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">
+          <div class="card" style="padding:0;overflow:hidden"><div style="height:84px;background:#1F2937"></div><div style="padding:var(--sp-3)"><strong>Texto</strong><br><span class="muted">#1F2937</span><br><code>--c-text</code></div></div><div class="card" style="padding:0;overflow:hidden"><div style="height:84px;background:#4B5563"></div><div style="padding:var(--sp-3)"><strong>Texto secundario</strong><br><span class="muted">#4B5563</span><br><code>--c-text-muted</code></div></div><div class="card" style="padding:0;overflow:hidden"><div style="height:84px;background:#C9D1CB"></div><div style="padding:var(--sp-3)"><strong>Borde</strong><br><span class="muted">#C9D1CB</span><br><code>--c-border</code></div></div><div class="card" style="padding:0;overflow:hidden"><div style="height:84px;background:#6B7280"></div><div style="padding:var(--sp-3)"><strong>Borde de control</strong><br><span class="muted">#6B7280</span><br><code>--c-border-strong</code></div></div><div class="card" style="padding:0;overflow:hidden"><div style="height:84px;background:#F6F8F5"></div><div style="padding:var(--sp-3)"><strong>Fondo</strong><br><span class="muted">#F6F8F5</span><br><code>--c-bg</code></div></div><div class="card" style="padding:0;overflow:hidden"><div style="height:84px;background:#92400E"></div><div style="padding:var(--sp-3)"><strong>Pendiente</strong><br><span class="muted">#92400E</span><br><code>--c-warning-700</code></div></div><div class="card" style="padding:0;overflow:hidden"><div style="height:84px;background:#065F46"></div><div style="padding:var(--sp-3)"><strong>Aceptada</strong><br><span class="muted">#065F46</span><br><code>--c-success-700</code></div></div><div class="card" style="padding:0;overflow:hidden"><div style="height:84px;background:#B42318"></div><div style="padding:var(--sp-3)"><strong>Rechazada</strong><br><span class="muted">#B42318</span><br><code>--c-danger-700</code></div></div><div class="card" style="padding:0;overflow:hidden"><div style="height:84px;background:#0F7B5F"></div><div style="padding:var(--sp-3)"><strong>WhatsApp</strong><br><span class="muted">#0F7B5F</span><br><code>--c-whatsapp</code></div></div>
+        </div>
+      </section>
+
+      <section class="section"><h2>2. Tipografía · Inter</h2>
+        <div class="card stack">
+          <div class="row between"><span style="font-size:36px;font-weight:800">Título 1 · Frescos del campo</span><span class="muted">36 px · ExtraBold</span></div>
+          <div class="row between"><span style="font-size:28px;font-weight:700">Título 2 · Mis productos</span><span class="muted">28 px · Bold</span></div>
+          <div class="row between"><span style="font-size:24px;font-weight:700">Título 3 · Resumen del mes</span><span class="muted">24 px · Bold</span></div>
+          <div class="row between"><span style="font-size:20px;font-weight:700">Título 4 · Aguacate Hass</span><span class="muted">20 px · Bold</span></div>
+          <div class="row between"><span style="font-size:18px">Texto destacado para introducciones</span><span class="muted">18 px · Regular</span></div>
+          <div class="row between"><span>Texto base. Es el tamaño mínimo de toda la interfaz.</span><span class="muted">16 px · Regular · interlineado 1,5</span></div>
+        </div>
+      </section>
+
+      <section class="section"><h2>3. Botones</h2>
+        <div class="card stack">
+          <div class="row"><button class="btn btn-primary">Primario</button><button class="btn btn-secondary">Secundario</button><button class="btn btn-ghost">Terciario</button><button class="btn btn-danger"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Peligro</button><button class="btn btn-whatsapp"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.5-4A8 8 0 1 1 8 18.5L4 20z"/><path d="M9 10c0 2.5 2.5 5 5 5l1.2-1.2-1.8-1-1 .8c-.8-.4-1.6-1.2-2-2l.8-1-1-1.8L9 10z"/></svg>WhatsApp</button><button class="btn btn-primary" disabled>Deshabilitado</button></div>
+          <div class="row"><button class="btn btn-primary btn-lg"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Botón grande · 56 px</button><span class="muted">Altura normal: 48 px · radio 8 px · texto 16 px Bold</span></div>
+        </div>
+      </section>
+
+      <section class="section"><h2>4. Formularios</h2>
+        <div class="card grid grid-2">
+          <div class="field"><label for="g1">Campo de texto</label><input class="input" id="g1" placeholder="Texto de ayuda dentro del campo"><p class="hint">Mensaje de ayuda debajo del campo</p></div>
+          <div class="field has-error"><label for="g2">Campo con error</label><input class="input" id="g2" value="laura@"><p class="error"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>Escribe un correo válido</p></div>
+          <div class="field"><label for="g3">Lista desplegable</label><select class="select" id="g3"><option value="">Todos los municipios</option><option>Dosquebradas</option><option selected>Marsella</option><option>Pereira</option><option>Santa Rosa de Cabal</option></select></div>
+          <div class="field"><span class="legend">Opciones grandes</span><div class="choices compact"><label class="choice"><input type="radio" name="g4" checked><span>Por kilo</span></label><label class="choice"><input type="radio" name="g4"><span>Por libra</span></label></div></div>
+        </div>
+      </section>
+
+      <section class="section"><h2>5. Estados y mensajes</h2>
+        <div class="card stack">
+          <div class="row"><span class="badge badge-pending"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Pendiente</span><span class="badge badge-accepted"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Aceptada</span><span class="badge badge-rejected"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Rechazada</span><span class="badge badge-live"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Publicado</span><span class="badge badge-paused"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>Pausado</span></div>
+          <p class="muted" style="margin:0">Los estados combinan color, ícono y texto: nunca dependen solo del color.</p>
+          <div class="alert alert-info"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg><p>Información: el pago se acuerda directamente con el productor.</p></div>
+          <div class="alert alert-success"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><p>Éxito: tu solicitud fue enviada.</p></div>
+          <div class="alert alert-warning"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4l2-2zM10 21h4"/></svg><p>Atención: tienes 3 solicitudes por responder.</p></div>
+        </div>
+      </section>
+
+      <section class="section"><h2>6. Componentes</h2>
+        <div class="grid grid-3" style="align-items:start">
+          <article class="card product-card" data-cat="frutas" data-mun="Santa Rosa de Cabal" data-name="aguacate hass">
+          <div class="media"><img src="img/aguacate.svg" alt="Aguacates Hass enteros y uno partido por la mitad"></div>
+          <div class="body">
+            <span class="muted">Frutas</span>
+            <h3>Aguacate Hass</h3>
+            <div class="price">$5.500 <small>/ kg</small></div>
+            <div class="meta"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Don Hernán · Finca La Esperanza</div>
+            <div class="meta"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Santa Rosa de Cabal</div>
+            <div class="meta"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7M12 11v10"/></svg>Disponible: 40 kg</div>
+            <a class="btn btn-secondary btn-block" href="producto.html">Ver producto</a>
+          </div>
+        </article>
+          <div class="stack">
+            <a class="card kpi alert" href="#"><span class="label">Solicitudes por responder</span><span class="value">3</span></a>
+            <div class="chips"><button class="chip" aria-pressed="true">Todas</button><button class="chip" aria-pressed="false"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7c-3-2-8-1-8 5 0 5 4 9 8 8 4 1 8-3 8-8 0-6-5-7-8-5z"/><path d="M12 7c0-2 1-4 3-4"/></svg>Frutas</button></div>
+            <a class="category" href="#"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 9 4 20M15 9a3 3 0 0 0-4-1L4 20l12-7a3 3 0 0 0-1-4z"/><path d="M15 9c1-2 3-3 6-3M15 9c1-2 1-4 0-6M15 9l3 2"/></svg>Verduras</a>
+          </div>
+          <div class="stack">
+            <div class="card"><div class="producer"><div class="avatar">HG</div><div><strong>Hernán Gómez</strong><div class="meta"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Santa Rosa de Cabal</div></div></div></div>
+            <ol class="stepper"><li class="done">Foto</li><li class="current">Producto</li><li>Precio</li></ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="section"><h2>7. Íconos</h2>
+        <div class="card row" style="gap:var(--sp-5)">
+          <span style="display:flex;flex-direction:column;align-items:center;gap:4px;width:64px"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="muted" style="font-size:1rem">search</span></span><span style="display:flex;flex-direction:column;align-items:center;gap:4px;width:64px"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span class="muted" style="font-size:1rem">pin</span></span><span style="display:flex;flex-direction:column;align-items:center;gap:4px;width:64px"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span class="muted" style="font-size:1rem">user</span></span><span style="display:flex;flex-direction:column;align-items:center;gap:4px;width:64px"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l2-6h14l2 6M4 10v10h16V10M9 20v-6h6v6"/></svg><span class="muted" style="font-size:1rem">store</span></span><span style="display:flex;flex-direction:column;align-items:center;gap:4px;width:64px"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.5 11h11L21 7H6.5"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg><span class="muted" style="font-size:1rem">cart</span></span><span style="display:flex;flex-direction:column;align-items:center;gap:4px;width:64px"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7c-3-2-8-1-8 5 0 5 4 9 8 8 4 1 8-3 8-8 0-6-5-7-8-5z"/><path d="M12 7c0-2 1-4 3-4"/></svg><span class="muted" style="font-size:1rem">fruta</span></span><span style="display:flex;flex-direction:column;align-items:center;gap:4px;width:64px"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 9 4 20M15 9a3 3 0 0 0-4-1L4 20l12-7a3 3 0 0 0-1-4z"/><path d="M15 9c1-2 3-3 6-3M15 9c1-2 1-4 0-6M15 9l3 2"/></svg><span class="muted" style="font-size:1rem">verdura</span></span><span style="display:flex;flex-direction:column;align-items:center;gap:4px;width:64px"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6v3l2 3v12H7V9l2-3z"/><path d="M7 13h10"/></svg><span class="muted" style="font-size:1rem">lacteo</span></span><span style="display:flex;flex-direction:column;align-items:center;gap:4px;width:64px"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V9"/><path d="M12 13c-3 0-4-2-4-4 3 0 4 2 4 4zM12 13c3 0 4-2 4-4-3 0-4 2-4 4zM12 18c-3 0-4-2-4-4 3 0 4 2 4 4zM12 18c3 0 4-2 4-4-3 0-4 2-4 4zM12 9c-1.5-1.5-1.5-4 0-6 1.5 2 1.5 4.5 0 6z"/></svg><span class="muted" style="font-size:1rem">grano</span></span><span style="display:flex;flex-direction:column;align-items:center;gap:4px;width:64px"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span class="muted" style="font-size:1rem">plus</span></span><span style="display:flex;flex-direction:column;align-items:center;gap:4px;width:64px"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="m14 6 4 4"/></svg><span class="muted" style="font-size:1rem">edit</span></span><span style="display:flex;flex-direction:column;align-items:center;gap:4px;width:64px"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><span class="muted" style="font-size:1rem">pause</span></span><span style="display:flex;flex-direction:column;align-items:center;gap:4px;width:64px"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg><span class="muted" style="font-size:1rem">trash</span></span><span style="display:flex;flex-direction:column;align-items:center;gap:4px;width:64px"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span class="muted" style="font-size:1rem">check</span></span><span style="display:flex;flex-direction:column;align-items:center;gap:4px;width:64px"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="muted" style="font-size:1rem">x</span></span><span style="display:flex;flex-direction:column;align-items:center;gap:4px;width:64px"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="muted" style="font-size:1rem">clock</span></span><span style="display:flex;flex-direction:column;align-items:center;gap:4px;width:64px"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4l2-2zM10 21h4"/></svg><span class="muted" style="font-size:1rem">bell</span></span><span style="display:flex;flex-direction:column;align-items:center;gap:4px;width:64px"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.5-4A8 8 0 1 1 8 18.5L4 20z"/><path d="M9 10c0 2.5 2.5 5 5 5l1.2-1.2-1.8-1-1 .8c-.8-.4-1.6-1.2-2-2l.8-1-1-1.8L9 10z"/></svg><span class="muted" style="font-size:1rem">chat</span></span><span style="display:flex;flex-direction:column;align-items:center;gap:4px;width:64px"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><span class="muted" style="font-size:1rem">camera</span></span><span style="display:flex;flex-direction:column;align-items:center;gap:4px;width:64px"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7M12 11v10"/></svg><span class="muted" style="font-size:1rem">box</span></span><span style="display:flex;flex-direction:column;align-items:center;gap:4px;width:64px"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13h5l2 3h4l2-3h5"/><path d="M5 5h14l2 8v6H3v-6l2-8z"/></svg><span class="muted" style="font-size:1rem">inbox</span></span><span style="display:flex;flex-direction:column;align-items:center;gap:4px;width:64px"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span class="muted" style="font-size:1rem">chart</span></span>
+        </div>
+        <p class="muted" style="margin-top:var(--sp-3)">Trazo de 2 px en cuadrícula de 24 × 24. Siempre acompañan a un texto.</p>
+      </section>
+
+      <section class="section"><h2>8. Espaciado, forma y accesibilidad</h2>
+        <div class="card grid grid-3">
+          <div><strong>Espaciado base 8</strong><p class="muted">4 · 8 · 12 · 16 · 24 · 32 · 48 · 64 px</p></div>
+          <div><strong>Radios</strong><p class="muted">8 px botones y campos · 12 px tarjetas · 999 px insignias</p></div>
+          <div><strong>Accesibilidad</strong><p class="muted">Contraste ≥ 4,5:1 · objetivos táctiles ≥ 48 px · foco visible azul de 3 px · textos ≥ 16 px</p></div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container row between">
+      <span>AgriMarket · Prototipo del MVP · Datos de ejemplo</span>
+      <span>Tus datos se tratan según la Ley 1581 de 2012</span>
+    </div>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

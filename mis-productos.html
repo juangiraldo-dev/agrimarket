@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mis productos · AgriMarket</title>
+  <meta name="description" content="AgriMarket conecta a pequeños productores agrícolas con compradores, sin intermediarios.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="navbar">
+    <div class="container">
+      <a class="brand" href="panel.html"><span class="brand-mark"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21c0-9 6-15 15-16-1 9-7 15-15 16z"/><path d="M5 21 14 12"/></svg></span>AgriMarket</a>
+      <span class="muted">Productor</span>
+      <button class="btn btn-ghost nav-toggle" aria-expanded="false" aria-controls="menu" data-nav-toggle><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menú</button>
+      <ul class="nav-links" id="menu">
+        <li><a href="panel.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9h-6v-6H9v6H3z"/></svg>Panel</a></li>
+        <li><a href="mis-productos.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7M12 11v10"/></svg>Mis productos</a></li>
+        <li><a href="publicar.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Publicar</a></li>
+        <li><a href="solicitudes.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13h5l2 3h4l2-3h5"/><path d="M5 5h14l2 8v6H3v-6l2-8z"/></svg>Solicitudes <span class="nav-count" data-pending-count aria-label="3 pendientes">3</span></a></li>
+        <li><a href="perfil.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Mi perfil</a></li>
+        <li><a href="index.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h11"/></svg>Salir</a></li>
+      </ul>
+    </div>
+  </header>
+  <main id="contenido">
+
+    <div class="container page">
+      <div class="page-head"><div><h1>Mis productos</h1><p class="muted" style="margin:0">Los productos pausados no aparecen en las búsquedas, pero siguen en tu perfil.</p></div>
+        <a class="btn btn-primary btn-lg" href="publicar.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Publicar producto</a></div>
+      <div class="card" style="padding:0;overflow:hidden">
+        <table class="table">
+          <caption class="sr-only">Productos publicados por Don Hernán</caption>
+          <thead><tr><th scope="col">Producto</th><th scope="col">Precio</th><th scope="col">Disponible</th><th scope="col">Estado</th><th scope="col">Acciones</th></tr></thead>
+          <tbody>
+          <tr data-product-row>
+              <td data-label="Producto"><span class="row" style="flex-wrap:nowrap"><span class="thumb"><img src="img/aguacate.svg" alt=""></span><strong>Aguacate Hass</strong></span></td>
+              <td data-label="Precio">$5.500 / kg</td>
+              <td data-label="Disponible">40 kg</td>
+              <td data-label="Estado" data-status><span class="badge badge-live"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Publicado</span></td>
+              <td data-label="Acciones" class="actions"><span class="row" style="gap:var(--sp-2)">
+                <a class="btn btn-ghost" href="publicar.html?editar=0" aria-label="Editar Aguacate Hass"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="m14 6 4 4"/></svg>Editar</a>
+                <button class="btn btn-ghost" data-toggle-pause aria-label="Pausar Aguacate Hass"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>Pausar</button>
+                <button class="btn btn-danger" data-delete aria-label="Eliminar Aguacate Hass"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>Eliminar</button>
+              </span></td>
+            </tr>
+          <tr data-product-row>
+              <td data-label="Producto"><span class="row" style="flex-wrap:nowrap"><span class="thumb"><img src="img/tomate.svg" alt=""></span><strong>Tomate chonto</strong></span></td>
+              <td data-label="Precio">$3.200 / kg</td>
+              <td data-label="Disponible">60 kg</td>
+              <td data-label="Estado" data-status><span class="badge badge-live"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Publicado</span></td>
+              <td data-label="Acciones" class="actions"><span class="row" style="gap:var(--sp-2)">
+                <a class="btn btn-ghost" href="publicar.html?editar=1" aria-label="Editar Tomate chonto"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="m14 6 4 4"/></svg>Editar</a>
+                <button class="btn btn-ghost" data-toggle-pause aria-label="Pausar Tomate chonto"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>Pausar</button>
+                <button class="btn btn-danger" data-delete aria-label="Eliminar Tomate chonto"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>Eliminar</button>
+              </span></td>
+            </tr>
+          <tr data-product-row>
+              <td data-label="Producto"><span class="row" style="flex-wrap:nowrap"><span class="thumb"><img src="img/mazorca.svg" alt=""></span><strong>Mazorca tierna</strong></span></td>
+              <td data-label="Precio">$1.500 / unidad</td>
+              <td data-label="Disponible">80 unidades</td>
+              <td data-label="Estado" data-status><span class="badge badge-live"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Publicado</span></td>
+              <td data-label="Acciones" class="actions"><span class="row" style="gap:var(--sp-2)">
+                <a class="btn btn-ghost" href="publicar.html?editar=2" aria-label="Editar Mazorca tierna"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="m14 6 4 4"/></svg>Editar</a>
+                <button class="btn btn-ghost" data-toggle-pause aria-label="Pausar Mazorca tierna"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>Pausar</button>
+                <button class="btn btn-danger" data-delete aria-label="Eliminar Mazorca tierna"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>Eliminar</button>
+              </span></td>
+            </tr>
+          <tr data-product-row>
+              <td data-label="Producto"><span class="row" style="flex-wrap:nowrap"><span class="thumb"><img src="img/lulo.svg" alt=""></span><strong>Lulo</strong></span></td>
+              <td data-label="Precio">$6.000 / kg</td>
+              <td data-label="Disponible">0 kg</td>
+              <td data-label="Estado" data-status><span class="badge badge-paused"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>Pausado (agotado)</span></td>
+              <td data-label="Acciones" class="actions"><span class="row" style="gap:var(--sp-2)">
+                <a class="btn btn-ghost" href="publicar.html?editar=3" aria-label="Editar Lulo"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="m14 6 4 4"/></svg>Editar</a>
+                <button class="btn btn-ghost" data-toggle-pause aria-label="Activar Lulo"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 5v14l12-7z"/></svg>Activar</button>
+                <button class="btn btn-danger" data-delete aria-label="Eliminar Lulo"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>Eliminar</button>
+              </span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container row between">
+      <span>AgriMarket · Prototipo del MVP · Datos de ejemplo</span>
+      <span>Tus datos se tratan según la Ley 1581 de 2012</span>
+    </div>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
