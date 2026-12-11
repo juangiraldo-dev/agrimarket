@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productor · AgriMarket</title>
+  <meta name="description" content="AgriMarket conecta a pequeños productores agrícolas con compradores, sin intermediarios.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="navbar">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="brand-mark"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21c0-9 6-15 15-16-1 9-7 15-15 16z"/><path d="M5 21 14 12"/></svg></span>AgriMarket</a>
+      <span class="muted" data-rol></span>
+      <button class="btn btn-ghost nav-toggle" aria-expanded="false" aria-controls="menu" data-nav-toggle><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menú</button>
+      <ul class="nav-links" id="menu"></ul>
+    </div>
+  </header>
+  <main id="contenido">
+    <div class="container page" data-productor>
+      <a class="back" href="buscar.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Volver a los productos</a>
+      <p class="cargando" role="status">Cargando…</p>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container row between">
+      <span>AgriMarket · MVP 1.0 · Proyecto académico</span>
+      <span>Tus datos se tratan según la <a href="privacidad.html">Ley 1581 de 2012</a></span>
+    </div>
+  </footer>
+  <script src="js/comun.js"></script>
+  <script src="js/paginas/productor.js"></script>
+</body>
+</html>

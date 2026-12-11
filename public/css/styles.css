@@ -89,9 +89,10 @@ a { color: var(--c-primary-700); text-underline-offset: 3px; }
 .row { display: flex; flex-wrap: wrap; gap: var(--sp-3); align-items: center; }
 .between { justify-content: space-between; }
 .grid { display: grid; gap: var(--sp-5); }
-.grid-2 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
-.grid-3 { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
-.grid-4 { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+/* min(…, 100%): en pantallas de 360 px la columna nunca es más ancha que su contenedor (RNF-03) */
+.grid-2 { grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
+.grid-3 { grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); }
+.grid-4 { grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); }
 .icon { width: 24px; height: 24px; flex: none; }
 .icon-sm { width: 20px; height: 20px; flex: none; }
 
@@ -314,6 +315,7 @@ fieldset { border: 0; padding: 0; margin: 0; }
 .auth { min-height: calc(100vh - 69px); display: grid; place-items: center; padding: var(--sp-6) var(--sp-4); }
 .auth .card { width: 100%; max-width: 520px; padding: var(--sp-6); }
 .auth .card.wide { max-width: 680px; }
+@media (max-width: 420px) { .auth { padding: var(--sp-5) var(--sp-3); } .auth .card { padding: var(--sp-5) var(--sp-4); } }
 
 /* Encabezado de página interna */
 .page-head { display: flex; justify-content: space-between; align-items: flex-end; gap: var(--sp-4); flex-wrap: wrap; margin-bottom: var(--sp-5); }
@@ -354,3 +356,38 @@ html.wf .bar span { background: #9CA3AF !important; }
 html.wf .brand-mark { background: #9CA3AF !important; }
 html.wf svg { color: #6B7280 !important; }
 html.wf .price, html.wf .kpi .value { color: #374151 !important; }
+
+/* =========================================================
+   Actividad 3 — componentes agregados al conectar el MVP.
+   Usan solo los tokens del UI Kit (sin colores nuevos).
+   ========================================================= */
+
+/* Diálogo de confirmación (rechazar, eliminar) */
+.dialogo { border: 0; border-radius: var(--r-lg); padding: var(--sp-6); width: min(520px, calc(100% - 32px)); box-shadow: var(--shadow-2); color: var(--c-text); }
+.dialogo::backdrop { background: rgba(17, 24, 39, .55); }
+.dialogo h2 { font-size: var(--fs-h3); margin: 0; }
+
+/* Fotos reales dentro del avatar */
+.avatar img { width: 100%; height: 100%; object-fit: cover; }
+
+/* Estado de carga mientras llegan los datos de la API */
+.cargando { color: var(--c-text-muted); padding: var(--sp-6) 0; display: flex; align-items: center; gap: var(--sp-3); }
+.cargando::before { content: ""; width: 24px; height: 24px; border-radius: 50%; border: 3px solid var(--c-primary-100); border-top-color: var(--c-primary-700); animation: girar .8s linear infinite; }
+@keyframes girar { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .cargando::before { animation: none; } }
+.btn[aria-busy="true"] { cursor: progress; }
+
+/* Cuentas de demostración en el ingreso (pruebas de usabilidad y video) */
+.demo { background: var(--c-primary-50); border: 1px dashed var(--c-primary-600); border-radius: var(--r-md); padding: var(--sp-4); }
+.demo p { margin: 0 0 var(--sp-2); }
+.demo .row .btn { flex: 1 1 200px; }
+
+/* Producto no disponible en el detalle */
+.media.apagada img { filter: grayscale(1); opacity: .7; }
+
+/* Contador de caracteres y ayudas cortas */
+.field .count { color: var(--c-text-muted); margin: 0; text-align: right; }
+
+/* Listas simples dentro de tarjetas */
+.lista-simple { margin: 0; padding-left: 1.25rem; }
+.lista-simple li + li { margin-top: var(--sp-2); }

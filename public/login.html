@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ingresar · AgriMarket</title>
+  <meta name="description" content="AgriMarket conecta a pequeños productores agrícolas con compradores, sin intermediarios.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="navbar">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="brand-mark"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21c0-9 6-15 15-16-1 9-7 15-15 16z"/><path d="M5 21 14 12"/></svg></span>AgriMarket</a>
+      <span class="muted" data-rol></span>
+      <button class="btn btn-ghost nav-toggle" aria-expanded="false" aria-controls="menu" data-nav-toggle><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menú</button>
+      <ul class="nav-links" id="menu"></ul>
+    </div>
+  </header>
+  <main id="contenido">
+    <div class="auth">
+      <div class="card">
+        <h1 style="font-size:var(--fs-h2)">Ingresa a tu cuenta</h1>
+        <p class="muted">Usa el correo y la contraseña con los que te registraste.</p>
+        <form class="stack" data-ingreso novalidate>
+          <div class="field">
+            <label for="correo">Correo electrónico</label>
+            <input class="input" type="email" id="correo" name="correo" autocomplete="email" placeholder="nombre@correo.com" required data-msg="Escribe un correo válido, por ejemplo nombre@correo.com">
+          </div>
+          <div class="field">
+            <label for="clave">Contraseña</label>
+            <input class="input" type="password" id="clave" name="clave" autocomplete="current-password" required data-msg="Escribe tu contraseña">
+          </div>
+          <label class="check"><input type="checkbox" id="show-pass" data-show-pass="clave"> <span>Mostrar contraseña</span></label>
+          <button class="btn btn-primary btn-lg btn-block" type="submit">Ingresar</button>
+        </form>
+        <hr style="border:0;border-top:1px solid var(--c-border);margin:var(--sp-5) 0">
+        <p style="text-align:center;margin:0">¿No tienes cuenta? <a href="registro.html" data-link-registro><strong>Regístrate gratis</strong></a></p>
+        <div class="demo" style="margin-top:var(--sp-5)">
+          <p><strong>Cuentas de demostración</strong> (contraseña <code>campo123</code>)</p>
+          <div class="row">
+            <button type="button" class="btn btn-secondary" data-demo="hernan@agrimarket.co">Entrar como productor</button>
+            <button type="button" class="btn btn-secondary" data-demo="laura@agrimarket.co">Entrar como compradora</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container row between">
+      <span>AgriMarket · MVP 1.0 · Proyecto académico</span>
+      <span>Tus datos se tratan según la <a href="privacidad.html">Ley 1581 de 2012</a></span>
+    </div>
+  </footer>
+  <script src="js/comun.js"></script>
+  <script src="js/paginas/ingreso.js"></script>
+</body>
+</html>

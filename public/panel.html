@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel del productor · AgriMarket</title>
+  <meta name="description" content="AgriMarket conecta a pequeños productores agrícolas con compradores, sin intermediarios.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="navbar">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="brand-mark"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21c0-9 6-15 15-16-1 9-7 15-15 16z"/><path d="M5 21 14 12"/></svg></span>AgriMarket</a>
+      <span class="muted" data-rol></span>
+      <button class="btn btn-ghost nav-toggle" aria-expanded="false" aria-controls="menu" data-nav-toggle><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menú</button>
+      <ul class="nav-links" id="menu"></ul>
+    </div>
+  </header>
+  <main id="contenido">
+    <div class="container page">
+      <div class="alert alert-success hidden" data-bienvenida role="status" style="margin-bottom:var(--sp-5)"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><p><strong>¡Tu cuenta está lista!</strong> El siguiente paso es publicar tu primer producto: toma una foto, ponle precio y listo.</p></div>
+      <div class="page-head">
+        <div><h1 data-saludo>Hola</h1><p class="muted" style="margin:0">Esto es lo que pasa hoy con tus ventas.</p></div>
+        <a class="btn btn-primary btn-lg" href="publicar.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Publicar producto</a>
+      </div>
+      <div data-panel><p class="cargando" role="status">Cargando…</p></div>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container row between">
+      <span>AgriMarket · MVP 1.0 · Proyecto académico</span>
+      <span>Tus datos se tratan según la <a href="privacidad.html">Ley 1581 de 2012</a></span>
+    </div>
+  </footer>
+  <script src="js/comun.js"></script>
+  <script src="js/paginas/panel.js"></script>
+</body>
+</html>

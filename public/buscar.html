@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buscar productos · AgriMarket</title>
+  <meta name="description" content="AgriMarket conecta a pequeños productores agrícolas con compradores, sin intermediarios.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="navbar">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="brand-mark"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21c0-9 6-15 15-16-1 9-7 15-15 16z"/><path d="M5 21 14 12"/></svg></span>AgriMarket</a>
+      <span class="muted" data-rol></span>
+      <button class="btn btn-ghost nav-toggle" aria-expanded="false" aria-controls="menu" data-nav-toggle><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menú</button>
+      <ul class="nav-links" id="menu"></ul>
+    </div>
+  </header>
+  <main id="contenido">
+    <div class="container page">
+      <div class="page-head"><div><h1>Productos frescos</h1><p class="muted" style="margin:0" data-result-count aria-live="polite">Buscando…</p></div></div>
+      <form class="card stack" role="search" data-filtros style="margin-bottom:var(--sp-5)">
+        <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:var(--sp-4)">
+          <div class="field"><label for="fq">Buscar por nombre</label><input class="input" id="fq" name="q" type="search" placeholder="Ej.: aguacate" autocomplete="off"></div>
+          <div class="field"><label for="fmun">Municipio</label><select class="select" id="fmun" name="mun" data-municipios="Todos los municipios"><option value="">Todos los municipios</option></select></div>
+        </div>
+        <div>
+          <p class="legend" style="margin-bottom:var(--sp-2)" id="cat-label">Categoría</p>
+          <div class="chips" role="group" aria-labelledby="cat-label">
+            <button type="button" class="chip" data-cat="" aria-pressed="true">Todas</button>
+            <button type="button" class="chip" data-cat="frutas" aria-pressed="false"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7c-3-2-8-1-8 5 0 5 4 9 8 8 4 1 8-3 8-8 0-6-5-7-8-5z"/><path d="M12 7c0-2 1-4 3-4"/></svg>Frutas</button>
+            <button type="button" class="chip" data-cat="verduras" aria-pressed="false"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 9 4 20M15 9a3 3 0 0 0-4-1L4 20l12-7a3 3 0 0 0-1-4z"/><path d="M15 9c1-2 3-3 6-3M15 9c1-2 1-4 0-6M15 9l3 2"/></svg>Verduras</button>
+            <button type="button" class="chip" data-cat="lacteos" aria-pressed="false"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6v3l2 3v12H7V9l2-3z"/><path d="M7 13h10"/></svg>Lácteos</button>
+            <button type="button" class="chip" data-cat="granos" aria-pressed="false"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V9"/><path d="M12 13c-3 0-4-2-4-4 3 0 4 2 4 4zM12 13c3 0 4-2 4-4-3 0-4 2-4 4zM12 18c-3 0-4-2-4-4 3 0 4 2 4 4zM12 18c3 0 4-2 4-4-3 0-4 2-4 4zM12 9c-1.5-1.5-1.5-4 0-6 1.5 2 1.5 4.5 0 6z"/></svg>Granos</button>
+          </div>
+        </div>
+      </form>
+      <div class="grid grid-3" data-resultados><p class="cargando" role="status">Cargando…</p></div>
+      <p class="muted hidden" data-mas style="margin-top:var(--sp-4)"></p>
+      <div class="card empty hidden" data-vacio>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <h2 style="font-size:var(--fs-h4)">No encontramos productos</h2>
+        <p class="muted">Prueba con otra categoría o elige “Todos los municipios”.</p>
+        <button class="btn btn-secondary" type="button" data-quitar>Quitar filtros</button>
+      </div>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container row between">
+      <span>AgriMarket · MVP 1.0 · Proyecto académico</span>
+      <span>Tus datos se tratan según la <a href="privacidad.html">Ley 1581 de 2012</a></span>
+    </div>
+  </footer>
+  <script src="js/comun.js"></script>
+  <script src="js/paginas/buscar.js"></script>
+</body>
+</html>

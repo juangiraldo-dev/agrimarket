@@ -7,6 +7,7 @@
   <meta name="description" content="AgriMarket conecta a pequeños productores agrícolas con compradores, sin intermediarios.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -14,22 +15,17 @@
   <header class="navbar">
     <div class="container">
       <a class="brand" href="index.html"><span class="brand-mark"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21c0-9 6-15 15-16-1 9-7 15-15 16z"/><path d="M5 21 14 12"/></svg></span>AgriMarket</a>
-      
+      <span class="muted" data-rol></span>
       <button class="btn btn-ghost nav-toggle" aria-expanded="false" aria-controls="menu" data-nav-toggle><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menú</button>
-      <ul class="nav-links" id="menu">
-        <li><a href="buscar.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Buscar productos</a></li>
-        <li><a href="login.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Ingresar</a></li>
-        <li><a href="registro.html" class="btn btn-primary" aria-current="page">Registrarme</a></li>
-      </ul>
+      <ul class="nav-links" id="menu"></ul>
     </div>
   </header>
   <main id="contenido">
-
     <div class="auth">
       <div class="card wide">
         <h1 style="font-size:var(--fs-h2)">Crea tu cuenta</h1>
         <p class="muted">Solo te pediremos lo necesario. Tardas menos de 2 minutos.</p>
-        <form class="stack" action="panel.html" data-register data-validate novalidate>
+        <form class="stack" data-registro novalidate>
           <fieldset>
             <legend class="legend" style="margin-bottom:var(--sp-3)">1. ¿Qué quieres hacer en AgriMarket?</legend>
             <div class="choices">
@@ -39,29 +35,29 @@
           </fieldset>
           <p class="legend" style="margin-bottom:0">2. Tus datos</p>
           <div class="grid grid-2" style="gap:var(--sp-4)">
-            <div class="field"><label for="nombre">Nombre completo</label><input class="input" id="nombre" autocomplete="name" required></div>
-            <div class="field"><label for="celular">Celular (WhatsApp)</label><input class="input" id="celular" type="tel" inputmode="numeric" autocomplete="tel" placeholder="300 123 4567" required></div>
-            <div class="field"><label for="correo">Correo electrónico</label><input class="input" id="correo" type="email" autocomplete="email" required>
-              <p class="error hidden" id="correo-error"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>Este correo ya tiene una cuenta. <a href="login.html">Ingresa aquí</a></p></div>
-            <div class="field"><label for="pass">Contraseña</label><input class="input" id="pass" type="password" autocomplete="new-password" minlength="6" required><p class="hint">Mínimo 6 caracteres</p></div>
-            <div class="field"><label for="municipio">Municipio</label><select class="select" id="municipio" required><option value="">Todos los municipios</option><option>Dosquebradas</option><option>Marsella</option><option>Pereira</option><option selected>Santa Rosa de Cabal</option></select></div>
-            <div class="field" data-only="productor"><label for="finca">Nombre de tu finca</label><input class="input" id="finca" placeholder="Ej.: Finca La Esperanza"></div>
+            <div class="field"><label for="nombre">Nombre completo</label><input class="input" id="nombre" name="nombre" autocomplete="name" required maxlength="80" data-msg="Escribe tu nombre completo"></div>
+            <div class="field"><label for="celular">Celular (WhatsApp)</label><input class="input" id="celular" name="celular" type="tel" inputmode="numeric" autocomplete="tel" placeholder="300 123 4567" required pattern="[0-9 ]{10,13}" data-msg="Escribe un celular de 10 dígitos, por ejemplo 300 123 4567" aria-describedby="celular-ayuda" data-describe="celular-ayuda"><p class="hint" id="celular-ayuda">Lo usamos para coordinar las entregas por WhatsApp.</p></div>
+            <div class="field"><label for="correo">Correo electrónico</label><input class="input" id="correo" name="correo" type="email" autocomplete="email" required data-msg="Escribe un correo válido, por ejemplo nombre@correo.com"></div>
+            <div class="field"><label for="clave">Contraseña</label><input class="input" id="clave" name="clave" type="password" autocomplete="new-password" minlength="6" required data-msg="La contraseña debe tener mínimo 6 caracteres" aria-describedby="clave-ayuda" data-describe="clave-ayuda"><p class="hint" id="clave-ayuda">Mínimo 6 caracteres</p></div>
+            <div class="field"><label for="municipio">Municipio</label><select class="select" id="municipio" name="municipio" required data-municipios="Elige tu municipio" data-msg="Elige tu municipio"><option value="">Elige tu municipio</option></select></div>
+            <div class="field" data-only="productor"><label for="finca">Nombre de tu finca <span class="muted">(opcional)</span></label><input class="input" id="finca" name="finca" maxlength="80" placeholder="Ej.: Finca La Esperanza"></div>
           </div>
-          <label class="check" data-only="productor"><input type="checkbox" checked> <span>Quiero recibir aviso por WhatsApp cuando llegue una solicitud nueva</span></label>
-          <label class="check"><input type="checkbox" required> <span>Autorizo el tratamiento de mis datos personales según la <a href="#">política de privacidad</a> (Ley 1581 de 2012)</span></label>
+          <label class="check" data-only="productor"><input type="checkbox" name="aviso_whatsapp" checked> <span>Quiero recibir aviso por WhatsApp cuando llegue una solicitud nueva</span></label>
+          <label class="check"><input type="checkbox" name="autoriza" required data-msg="Para crear la cuenta debes autorizar el tratamiento de tus datos"> <span>Autorizo el tratamiento de mis datos personales según la <a href="privacidad.html" target="_blank">política de privacidad</a> (Ley 1581 de 2012)</span></label>
           <div class="alert alert-info"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg><p>AgriMarket no cobra comisiones ni pide datos bancarios. El pago se acuerda directamente con la otra persona.</p></div>
           <button class="btn btn-primary btn-lg btn-block" type="submit">Crear mi cuenta</button>
-          <p style="text-align:center;margin:0">¿Ya tienes cuenta? <a href="login.html"><strong>Ingresa</strong></a></p>
+          <p style="text-align:center;margin:0">¿Ya tienes cuenta? <a href="login.html" data-link-ingreso><strong>Ingresa</strong></a></p>
         </form>
       </div>
     </div>
   </main>
   <footer class="footer">
     <div class="container row between">
-      <span>AgriMarket · Prototipo del MVP · Datos de ejemplo</span>
-      <span>Tus datos se tratan según la Ley 1581 de 2012</span>
+      <span>AgriMarket · MVP 1.0 · Proyecto académico</span>
+      <span>Tus datos se tratan según la <a href="privacidad.html">Ley 1581 de 2012</a></span>
     </div>
   </footer>
-  <script src="js/app.js"></script>
+  <script src="js/comun.js"></script>
+  <script src="js/paginas/registro.js"></script>
 </body>
 </html>
